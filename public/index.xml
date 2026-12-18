@@ -22,7 +22,7 @@ Minjae Lee*, Yoonjae Jung*, &lt;span style="text-decoration:underline;">Sangdon 
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>The Fortieth Annual Conference on Neural Information Processing Systems&lt;/em>, 2026
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">NeurIPS&lt;/span>
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#fee2e2; color:#b91c1c;">🏆 Best Paper Finalist from CKAIA&lt;/span>
 &lt;span style="font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">ICLR&amp;#39;26 Reliable Autonomy Workshop&lt;/span>
@@ -41,7 +41,7 @@ MoonJeong Park*, Seungbeom Lee*, Kyungmin Kim, Jaeseung Heo, Seunghyuk Cho, Shou
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>The Fortieth Annual Conference on Neural Information Processing Systems&lt;/em>, 2026
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">NeurIPS&lt;/span>
 &lt;/div>
 &lt;/div>
@@ -69,9 +69,10 @@ Jaewoo Jeong, Taesoo Kim, &lt;span style="text-decoration:underline;">Sangdon Pa
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>International Conference on Machine Learning&lt;/em>, 2026
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">ICML&lt;/span>
-&lt;span style="font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">NeurIPS&amp;#39;25 DL4C Workshop&lt;/span>
+&lt;span style="font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">NeurIPS&amp;#39;25 DL4C Workshop&lt;/span>&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:8px; row-gap:3px; font-size:11px; font-weight:400; padding:2px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/georgia-tech.svg" alt="Georgia Tech" title="Georgia Tech" style="display:block; box-sizing:content-box; height:17px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;img src="https://sangdon.github.io/media/logos/microsoft.svg" alt="Microsoft" title="Microsoft" style="display:block; box-sizing:content-box; height:11px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://arxiv.org/abs/2505.13553" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">arXiv&lt;/a>
@@ -87,7 +88,7 @@ Junyoung Yang*, Kyungmin Kim*, &lt;span style="text-decoration:underline;">Sangd
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>International Conference on Learning Representations&lt;/em>, 2026
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">ICLR&lt;/span>
 &lt;span style="font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">ICLR&amp;#39;26 Reliable Autonomy Workshop&lt;/span>
 &lt;/div>
@@ -105,9 +106,11 @@ Minjae Lee*, Kyungmin Kim*, Taesoo Kim, &lt;span style="text-decoration:underlin
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>Neural Information Processing Systems&lt;/em>, 2024
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">NeurIPS&lt;/span>
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#fee2e2; color:#b91c1c;">🏆 Spotlight (Top 2.08%)&lt;/span>&lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#fee2e2; color:#b91c1c;">🏆 POSTECH GSAI BK21 Best Paper Award&lt;/span>
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:8px; row-gap:3px; font-size:11px; font-weight:400; padding:2px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/georgia-tech.svg" alt="Georgia Tech" title="Georgia Tech" style="display:block; box-sizing:content-box; height:17px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://arxiv.org/abs/2307.09254" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">arXiv&lt;/a>
@@ -123,10 +126,11 @@ Shuo Li, &lt;span style="text-decoration:underline;">Sangdon Park&lt;/span>, Ins
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>North American Chapter of the Association for Computational Linguistics&lt;/em>, 2024
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">NAACL&lt;/span>
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#fee2e2; color:#b91c1c;">🏆 ICML&amp;#39;23 TEACH Workshop Best Paper Award&lt;/span>
-&lt;span style="font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">ICML&amp;#39;23 TEACH Workshop&lt;/span>
+&lt;span style="font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">ICML&amp;#39;23 TEACH Workshop&lt;/span>&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:8px; row-gap:3px; font-size:11px; font-weight:400; padding:2px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/upenn.svg" alt="UPenn" title="UPenn" style="display:block; box-sizing:content-box; height:19px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://arxiv.org/abs/2307.04642" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">arXiv&lt;/a>
@@ -142,8 +146,10 @@ Wenwen Si, &lt;span style="text-decoration:underline;">Sangdon Park&lt;/span>, I
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>International Conference on Learning Representations&lt;/em>, 2024
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">ICLR&lt;/span>
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:8px; row-gap:3px; font-size:11px; font-weight:400; padding:2px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/upenn.svg" alt="UPenn" title="UPenn" style="display:block; box-sizing:content-box; height:19px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://arxiv.org/abs/2310.12964" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">arXiv&lt;/a>
@@ -159,7 +165,7 @@ Wenwen Si, &lt;span style="text-decoration:underline;">Sangdon Park&lt;/span>, I
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>USENIX Security Symposium&lt;/em>, 2023
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">Security&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
@@ -176,7 +182,7 @@ Ramneet Kaur, Kaustubh Sridhar, &lt;span style="text-decoration:underline;">Sang
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>International Conference on Cyber-Physical Systems&lt;/em>, 2023
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#e5e7eb; color:#1f2937;">ICCPS&lt;/span>
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#fee2e2; color:#b91c1c;">🏆 ICCPS&amp;#39;23 Best Paper Award Finalist&lt;/span>
 &lt;/div>
@@ -194,7 +200,7 @@ Ramneet Kaur, Kaustubh Sridhar, &lt;span style="text-decoration:underline;">Sang
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>Neural Information Processing Systems&lt;/em>, 2022
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">NeurIPS&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
@@ -211,7 +217,7 @@ Sooyong Jang, &lt;span style="text-decoration:underline;">Sangdon Park&lt;/span>
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>International Conference on Machine Learning&lt;/em>, 2022
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">ICML&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
@@ -229,7 +235,7 @@ Sooyong Jang, &lt;span style="text-decoration:underline;">Sangdon Park&lt;/span>
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>International Conference on Learning Representations&lt;/em>, 2022
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">ICLR&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
@@ -260,7 +266,7 @@ Ramneet Kaur, Susmit Jha, Anirban Roy, &lt;span style="text-decoration:underline
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>Association for the Advancement of Artificial Intelligence&lt;/em>, 2022
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">AAAI&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
@@ -277,7 +283,7 @@ Ramneet Kaur, Susmit Jha, Anirban Roy, &lt;span style="text-decoration:underline
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>International Conference on Learning Representations&lt;/em>, 2021
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">ICLR&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
@@ -294,7 +300,7 @@ Ramneet Kaur, Susmit Jha, Anirban Roy, &lt;span style="text-decoration:underline
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>International Conference on Artificial Intelligence and Statistics&lt;/em>, 2020
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#e5e7eb; color:#1f2937;">AISTATS&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
@@ -311,7 +317,7 @@ Ramneet Kaur, Susmit Jha, Anirban Roy, &lt;span style="text-decoration:underline
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>International Conference on Learning Representations&lt;/em>, 2020
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">ICLR&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
@@ -328,7 +334,7 @@ Ramneet Kaur, Susmit Jha, Anirban Roy, &lt;span style="text-decoration:underline
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>International Conference on Cyber-Physical Systems&lt;/em>, 2017
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#e5e7eb; color:#1f2937;">ICCPS&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
@@ -357,9 +363,10 @@ Minjae Lee, Kyunghyun Cho, &lt;span style="text-decoration:underline;">Sangdon P
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>International Conference on Learning Representations&lt;/em>, 2027
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">ICLR&lt;/span>
-&lt;span style="font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">Joint work with &lt;img src="https://sangdon.github.io/media/logos/nyu-wordmark.svg" alt="NYU" style="display:inline-block; height:9px; width:auto; margin:0; vertical-align:baseline; background:#fff; border-radius:1px;">&lt;/span>
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:8px; row-gap:3px; font-size:11px; font-weight:400; padding:2px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/nyu-wordmark.svg" alt="NYU" title="NYU" style="display:block; box-sizing:content-box; height:9px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://arxiv.org/abs/2610.04845" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">arXiv&lt;/a>
@@ -375,7 +382,7 @@ Minjae Lee*, Yoonjae Jung*, &lt;span style="text-decoration:underline;">Sangdon 
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>The Fortieth Annual Conference on Neural Information Processing Systems&lt;/em>, 2026
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">NeurIPS&lt;/span>
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#fee2e2; color:#b91c1c;">🏆 Best Paper Finalist from CKAIA&lt;/span>
 &lt;span style="font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">ICLR&amp;#39;26 Reliable Autonomy Workshop&lt;/span>
@@ -393,6 +400,10 @@ Minjae Gwon*, Minseok Kim*, Taesoo Kim, &lt;span style="text-decoration:underlin
 &lt;/div>
 &lt;div class="pub-card-venue" style="font-size:12px;">
 2026
+&lt;/div>
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:8px; row-gap:3px; font-size:11px; font-weight:400; padding:2px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/georgia-tech.svg" alt="Georgia Tech" title="Georgia Tech" style="display:block; box-sizing:content-box; height:17px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;img src="https://sangdon.github.io/media/logos/microsoft.svg" alt="Microsoft" title="Microsoft" style="display:block; box-sizing:content-box; height:11px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://arxiv.org/abs/2612.08921" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">arXiv&lt;/a>
@@ -422,8 +433,10 @@ Xiang Cheng, Fan Sang, Yibin Yang, Hang Zhang, &lt;span style="text-decoration:u
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>The ACM Conference on Computer and Communications Security&lt;/em>, 2026
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">CCS&lt;/span>
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:8px; row-gap:3px; font-size:11px; font-weight:400; padding:2px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/georgia-tech.svg" alt="Georgia Tech" title="Georgia Tech" style="display:block; box-sizing:content-box; height:17px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;img src="https://sangdon.github.io/media/logos/microsoft.svg" alt="Microsoft" title="Microsoft" style="display:block; box-sizing:content-box; height:11px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;img src="https://sangdon.github.io/media/logos/toronto.svg" alt="University of Toronto" title="University of Toronto" style="display:block; box-sizing:content-box; height:18px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;/div>
 &lt;div class="pub-card" style="padding:0.9rem 1.1rem; border-radius:12px; margin-bottom:0.6rem;">
@@ -436,7 +449,7 @@ Jaewan Choi*, Junyoung Yang*, &lt;span style="text-decoration:underline;">Sangdo
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>The 2026 Conference on Empirical Methods in Natural Language Processing&lt;/em>, 2026
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#e5e7eb; color:#1f2937;">EMNLP Findings&lt;/span>
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#fee2e2; color:#b91c1c;">🏆 Best Paper Award from CKAIA&lt;/span>
 &lt;/div>
@@ -454,7 +467,7 @@ Kyungmin Kim*, Youngbin Choi*, Seoyeon Lee, Suhyeon Jun, Dongwoo Kim†, &lt;spa
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>The 2026 Conference on Empirical Methods in Natural Language Processing&lt;/em>, 2026
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#e5e7eb; color:#1f2937;">EMNLP Findings&lt;/span>
 &lt;span style="font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">ICML&amp;#39;26 RLxF Workshop&lt;/span>
 &lt;/div>
@@ -472,7 +485,7 @@ Sechan Lee, Hyounghun Kim, &lt;span style="text-decoration:underline;">Sangdon P
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>The 2026 Conference on Empirical Methods in Natural Language Processing&lt;/em>, 2026
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#e5e7eb; color:#1f2937;">EMNLP Findings&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
@@ -489,8 +502,10 @@ Xiang Cheng*, &lt;span style="text-decoration:underline;">Sangdon Park*&lt;/span
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>International Conference on Dependable Systems and Networks&lt;/em>, 2026
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#e5e7eb; color:#1f2937;">DSN&lt;/span>
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:8px; row-gap:3px; font-size:11px; font-weight:400; padding:2px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/georgia-tech.svg" alt="Georgia Tech" title="Georgia Tech" style="display:block; box-sizing:content-box; height:17px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;img src="https://sangdon.github.io/media/logos/microsoft.svg" alt="Microsoft" title="Microsoft" style="display:block; box-sizing:content-box; height:11px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://arxiv.org/abs/2211.00111" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">arXiv&lt;/a>
@@ -506,7 +521,7 @@ Kyungmin Kim, Youngbin Choi, Hyounghun Kim, Dongwoo Kim, &lt;span style="text-de
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>Findings of the Association for Computational Linguistics: EMNLP&lt;/em>, 2025
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#e5e7eb; color:#1f2937;">EMNLP Findings&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
@@ -524,7 +539,7 @@ Jeongyeon Hwang, Junyoung Park, Hyejin Park, Dongwoo Kim, &lt;span style="text-d
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>Empirical Methods in Natural Language Processing&lt;/em>, 2025
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">EMNLP&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
@@ -541,7 +556,7 @@ Saemi Moon*, Minjong Lee*, &lt;span style="text-decoration:underline;">Sangdon P
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>International Conference on Computer Vision&lt;/em>, 2025
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">ICCV&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
@@ -558,8 +573,10 @@ Taesoo Kim, HyungSeok Han, Soyeon Park, Dae R. Jeong, Dohyeok Kim, Dongkwan Kim,
 &lt;div class="pub-card-venue" style="font-size:12px;">
 2025
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#fee2e2; color:#b91c1c;">🏆 DARPA AIxCC Winner - $(4&amp;#43;2)M Award&lt;/span>
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:8px; row-gap:3px; font-size:11px; font-weight:400; padding:2px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/georgia-tech.svg" alt="Georgia Tech" title="Georgia Tech" style="display:block; box-sizing:content-box; height:17px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;img src="https://sangdon.github.io/media/logos/samsung-research.png" alt="Samsung Research" title="Samsung Research" style="display:block; box-sizing:content-box; height:11px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://arxiv.org/abs/2509.14589" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">arXiv&lt;/a>
@@ -585,7 +602,7 @@ Minjae Lee*, Yoonjae Jung*, &lt;span style="text-decoration:underline;">Sangdon 
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>The Fortieth Annual Conference on Neural Information Processing Systems&lt;/em>, 2026
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">NeurIPS&lt;/span>
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#fee2e2; color:#b91c1c;">🏆 Best Paper Finalist from CKAIA&lt;/span>
 &lt;span style="font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">ICLR&amp;#39;26 Reliable Autonomy Workshop&lt;/span>
@@ -632,8 +649,10 @@ Haoran Wang, Zheng Yang, &lt;span style="text-decoration:underline;">Sangdon Par
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>International Conference on Dependable Systems and Networks&lt;/em>, 2025
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#e5e7eb; color:#1f2937;">DSN&lt;/span>
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:8px; row-gap:3px; font-size:11px; font-weight:400; padding:2px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/georgia-tech.svg" alt="Georgia Tech" title="Georgia Tech" style="display:block; box-sizing:content-box; height:17px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;img src="https://sangdon.github.io/media/logos/tii.svg" alt="TII" title="TII" style="display:block; box-sizing:content-box; height:22px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://ieeexplore.ieee.org/document/11068853" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">IEEE&lt;/a>
@@ -649,7 +668,7 @@ Hyejin Park*, Jeongyeon Hwang*, Sunung Mun, &lt;span style="text-decoration:unde
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>Computer Vision and Pattern Recognition&lt;/em>, 2024
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">CVPR&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
@@ -666,7 +685,7 @@ Wenwen Si, Shuo Li, &lt;span style="text-decoration:underline;">Sangdon Park&lt;
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>Computer Vision and Pattern Recognition&lt;/em>, 2023
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">CVPR&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
@@ -683,7 +702,7 @@ Ramneet Kaur, Kaustubh Sridhar, &lt;span style="text-decoration:underline;">Sang
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>International Conference on Cyber-Physical Systems&lt;/em>, 2023
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#e5e7eb; color:#1f2937;">ICCPS&lt;/span>
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#fee2e2; color:#b91c1c;">🏆 ICCPS&amp;#39;23 Best Paper Award Finalist&lt;/span>
 &lt;/div>
@@ -701,7 +720,7 @@ Sooyong Jang, &lt;span style="text-decoration:underline;">Sangdon Park&lt;/span>
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>International Conference on Machine Learning&lt;/em>, 2022
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">ICML&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
@@ -733,7 +752,7 @@ Ramneet Kaur, Susmit Jha, Anirban Roy, &lt;span style="text-decoration:underline
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>Association for the Advancement of Artificial Intelligence&lt;/em>, 2022
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">AAAI&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
@@ -750,7 +769,7 @@ Jean Oh, Thomas M Howard, Matthew R Walter, Daniel Barber, Menglong Zhu, &lt;spa
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>International Symposium on Experimental Robotics&lt;/em>, 2016
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#e5e7eb; color:#1f2937;">ISER&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
@@ -767,7 +786,7 @@ Jean Oh, Thomas M Howard, Matthew R Walter, Daniel Barber, Menglong Zhu, &lt;spa
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>European Conference on Computer Vision&lt;/em>, 2012
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">ECCV&lt;/span>
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#fee2e2; color:#b91c1c;">🏆 Distinguished MS Dissertation Award&lt;/span>
 &lt;/div>
@@ -795,8 +814,10 @@ Junyoung Park, Namgyu Park, Sechan Lee, Yoon-Chan Jhi, Jihoon Cho, &lt;span styl
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>The Fortieth Annual Conference on Neural Information Processing Systems&lt;/em>, 2026
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">NeurIPS&lt;/span>
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:8px; row-gap:3px; font-size:11px; font-weight:400; padding:2px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/samsung-sds.svg" alt="Samsung SDS" title="Samsung SDS" style="display:block; box-sizing:content-box; height:9px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://arxiv.org/abs/2607.11070" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">arXiv&lt;/a>
@@ -812,7 +833,7 @@ Jeongyeon Hwang, &lt;span style="text-decoration:underline;">Sangdon Park&lt;/sp
 &lt;div class="pub-card-venue" style="font-size:12px;">
 &lt;em>International Conference on Machine Learning&lt;/em>, 2026
 &lt;/div>
-&lt;div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">ICML&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">

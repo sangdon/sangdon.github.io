@@ -27,8 +27,8 @@
     {{- if or $item.Params.publication $showShortInline }}, {{ end -}}
     {{ $item.Date.Format "2006" }}
   </div>
-  {{ if or $item.Params.awards $isTop $isNonTop $item.Params.badge }}
-  <div style="display:flex; flex-wrap:wrap; gap:4px; margin-top:5px;">
+  {{ if or $item.Params.awards $isTop $isNonTop $item.Params.badge $item.Params.collab }}
+  <div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
     {{ if $isTop }}<span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">{{ $item.Params.publication_short }}</span>{{ end }}
     {{ if $isNonTop }}<span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#e5e7eb; color:#1f2937;">{{ $item.Params.publication_short }}</span>{{ end }}
     {{ with $item.Params.awards }}
@@ -37,14 +37,20 @@
       {{ else }}<span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#fee2e2; color:#b91c1c;">{{ . }}</span>
       {{ end }}
     {{ end }}
-    {{ with $item.Params.badge }}<span style="font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
-      {{- /* The logo replaces the word badge_logo_alt at the end of the badge text. */ -}}
-      {{- $logo := $item.Params.badge_logo -}}
-      {{- $alt := $item.Params.badge_logo_alt -}}
-      {{- if and $logo $alt (fileExists (printf "static%s" $logo)) -}}
-        {{- strings.TrimSuffix $alt . -}}<img src="{{ $logo | relURL }}" alt="{{ $alt }}" style="display:inline-block; height:9px; width:auto; margin:0; vertical-align:baseline; background:#fff; border-radius:1px;">
-      {{- else -}}
-        {{- . -}}
+    {{ with $item.Params.badge }}<span style="font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">{{ . }}</span>{{ end }}
+    {{- /* External collaborators: bib field `collab`, names separated by ";". Logos come from data/collab_logos.yaml. */ -}}
+    {{ with $item.Params.collab }}<span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:8px; row-gap:3px; font-size:11px; font-weight:400; padding:2px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+      <span>Joint work with</span>
+      {{- range split . ";" -}}
+        {{- $name := trim . " " -}}
+        {{- $logo := index site.Data.collab_logos $name -}}
+        {{- $hasLogo := false -}}
+        {{- with $logo }}{{ $hasLogo = fileExists (printf "static%s" .file) }}{{ end -}}
+        {{- if $hasLogo -}}
+          <img src="{{ $logo.file | relURL }}" alt="{{ $name }}" title="{{ $name }}" style="display:block; box-sizing:content-box; height:{{ $logo.height }}px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">
+        {{- else -}}
+          <span>{{ $name }}</span>
+        {{- end -}}
       {{- end -}}
     </span>{{ end }}
   </div>

@@ -1,0 +1,27 @@
+# Logos for the "Joint work with" badge on publication cards.
+# Keys match the names in the bib `collab` field (separate several names with ";").
+# A name without an entry here is shown as text. Height is in pixels.
+NYU:                    # nyu.edu site header
+  file: /media/logos/nyu-wordmark.svg
+  height: 9
+Georgia Tech:           # Wikimedia Commons, "Georgia Tech logo 2021.svg"
+  file: /media/logos/georgia-tech.svg
+  height: 17
+Microsoft:              # Wikimedia Commons, "Microsoft logo (2012).svg"
+  file: /media/logos/microsoft.svg
+  height: 11
+University of Toronto:  # utoronto.ca site header, white recolored to U of T blue
+  file: /media/logos/toronto.svg
+  height: 18
+UPenn:                  # Wikimedia Commons, "University of Pennsylvania wordmark.svg"
+  file: /media/logos/upenn.svg
+  height: 19
+Samsung SDS:            # Wikimedia Commons, "SAMSUNGSDS Wordmark.svg"
+  file: /media/logos/samsung-sds.svg
+  height: 9
+Samsung Research:       # research.samsung.com site header
+  file: /media/logos/samsung-research.png
+  height: 11
+TII:                    # tii.ae site header
+  file: /media/logos/tii.svg
+  height: 22
