@@ -20,10 +20,10 @@ A quick recap of our lab's papers at 2026 conferences:
 3. **LLM Watermark Evasion via Bias Inversion** — ICML'26
 4. **Towards Functional Correctness of Code Models with Selective Generation** — ICML'26
 5. **The Illusion of Rust Safety: Detecting Modular Unsafe Functions with LLMs** — CCS'26
-6. **SAUL: Sharpness-Aware Augmented-Lagrangian Unlearning** — EMNLP Findings'26 (🏆 Best Paper Award from CKAIA)
+6. **SAUL: Sharpness-Aware Augmented-Lagrangian Unlearning** — EMNLP Findings'26 (🏆 Best Paper Award from CKAIA'26)
 7. **Can We Stop Malicious AI? KILLBENCH: A Benchmark for External AI Kill Switch Feasibility** — EMNLP Findings'26
 8. **The Interplay of Harness Design and Post-Training in LLM Agents** — EMNLP Findings'26
-9. **Online Conformal Abstention Under Adversarial Bandit Feedback** — NeurIPS'26 (🏆 Best Paper Finalist from CKAIA)
+9. **Online Conformal Abstention Under Adversarial Bandit Feedback** — NeurIPS'26 (🏆 Best Paper Finalist from CKAIA'25)
 10. **MJ: Multi-turn LLM Jailbreaking via Decomposed Credit Assignment** — NeurIPS'26
 11. **Transductive Generalization for GNNs via Optimal Transport** — NeurIPS'26
 
