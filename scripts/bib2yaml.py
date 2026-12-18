@@ -225,6 +225,8 @@ def main():
             "doi": (entry.get("doi") or "").strip() or None,
             "links": build_links(entry) or None,
             "badge": badge or None,
+            "badge_logo": (entry.get("badge_logo") or "").strip() or None,
+            "badge_logo_alt": (entry.get("badge_logo_alt") or "").strip() or None,
             "awards": awards or None,
             "research_areas": research_areas,
             "selected": True if selected else None,

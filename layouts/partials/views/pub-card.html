@@ -37,7 +37,16 @@
       {{ else }}<span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#fee2e2; color:#b91c1c;">{{ . }}</span>
       {{ end }}
     {{ end }}
-    {{ with $item.Params.badge }}<span style="font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">{{ . }}</span>{{ end }}
+    {{ with $item.Params.badge }}<span style="font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+      {{- /* The logo replaces the word badge_logo_alt at the end of the badge text. */ -}}
+      {{- $logo := $item.Params.badge_logo -}}
+      {{- $alt := $item.Params.badge_logo_alt -}}
+      {{- if and $logo $alt (fileExists (printf "static%s" $logo)) -}}
+        {{- strings.TrimSuffix $alt . -}}<img src="{{ $logo | relURL }}" alt="{{ $alt }}" style="display:inline-block; height:9px; width:auto; margin:0; vertical-align:baseline; background:#fff; border-radius:1px;">
+      {{- else -}}
+        {{- . -}}
+      {{- end -}}
+    </span>{{ end }}
   </div>
   {{ end }}
   {{ with $item.Params.links }}
