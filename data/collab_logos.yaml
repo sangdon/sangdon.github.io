@@ -1,27 +1,43 @@
 # Logos for the "Joint work with" badge on publication cards.
 # Keys match the names in the bib `collab` field (separate several names with ";").
 # A name without an entry here is shown as text. Height is in pixels.
-NYU:                    # nyu.edu site header
+# nyu.edu site header
+NYU:
   file: /media/logos/nyu-wordmark.svg
   height: 9
-Georgia Tech:           # Wikimedia Commons, "Georgia Tech logo 2021.svg"
+# Wikimedia Commons "Georgia Tech logo 2021.svg", cropped to the GT mark
+Georgia Tech:
   file: /media/logos/georgia-tech.svg
-  height: 17
-Microsoft:              # Wikimedia Commons, "Microsoft logo (2012).svg"
+  height: 13
+# Wikimedia Commons "Microsoft logo (2012).svg"
+Microsoft:
   file: /media/logos/microsoft.svg
-  height: 11
-University of Toronto:  # utoronto.ca site header, white recolored to U of T blue
+  height: 12
+# utoronto.ca header, recolored to U of T blue, cropped to "TORONTO"
+University of Toronto:
   file: /media/logos/toronto.svg
-  height: 18
-UPenn:                  # Wikimedia Commons, "University of Pennsylvania wordmark.svg"
+  height: 9
+# Wikimedia Commons "University of Pennsylvania wordmark.svg", cropped to "Penn"
+UPenn:
   file: /media/logos/upenn.svg
-  height: 19
-Samsung SDS:            # Wikimedia Commons, "SAMSUNGSDS Wordmark.svg"
+  height: 12
+# Wikimedia Commons "Carnegie Mellon University wordmark.svg"
+Carnegie Mellon University:
+  file: /media/logos/cmu.svg
+  height: 10
+# Wikimedia Commons "MIT 2023 red logo.svg"
+MIT:
+  file: /media/logos/mit.svg
+  height: 11
+# Wikimedia Commons "SAMSUNGSDS Wordmark.svg"
+Samsung SDS:
   file: /media/logos/samsung-sds.svg
   height: 9
-Samsung Research:       # research.samsung.com site header
+# research.samsung.com header
+Samsung Research:
   file: /media/logos/samsung-research.png
   height: 11
-TII:                    # tii.ae site header
+# tii.ae header, full logo
+TII:
   file: /media/logos/tii.svg
-  height: 22
+  height: 16

@@ -71,8 +71,8 @@ Jaewoo Jeong, Taesoo Kim, &lt;span style="text-decoration:underline;">Sangdon Pa
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">ICML&lt;/span>
-&lt;span style="font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">NeurIPS&amp;#39;25 DL4C Workshop&lt;/span>&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:8px; row-gap:3px; font-size:11px; font-weight:400; padding:2px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
-&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/georgia-tech.svg" alt="Georgia Tech" title="Georgia Tech" style="display:block; box-sizing:content-box; height:17px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;img src="https://sangdon.github.io/media/logos/microsoft.svg" alt="Microsoft" title="Microsoft" style="display:block; box-sizing:content-box; height:11px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
+&lt;span style="font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">NeurIPS&amp;#39;25 DL4C Workshop&lt;/span>&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:7px; row-gap:2px; font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/georgia-tech.svg" alt="Georgia Tech" title="Georgia Tech" style="display:block; box-sizing:content-box; height:13px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;img src="https://sangdon.github.io/media/logos/microsoft.svg" alt="Microsoft" title="Microsoft" style="display:block; box-sizing:content-box; height:12px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://arxiv.org/abs/2505.13553" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">arXiv&lt;/a>
@@ -109,8 +109,8 @@ Minjae Lee*, Kyungmin Kim*, Taesoo Kim, &lt;span style="text-decoration:underlin
 &lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">NeurIPS&lt;/span>
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#fee2e2; color:#b91c1c;">🏆 Spotlight (Top 2.08%)&lt;/span>&lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#fee2e2; color:#b91c1c;">🏆 POSTECH GSAI BK21 Best Paper Award&lt;/span>
-&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:8px; row-gap:3px; font-size:11px; font-weight:400; padding:2px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
-&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/georgia-tech.svg" alt="Georgia Tech" title="Georgia Tech" style="display:block; box-sizing:content-box; height:17px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:7px; row-gap:2px; font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/georgia-tech.svg" alt="Georgia Tech" title="Georgia Tech" style="display:block; box-sizing:content-box; height:13px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://arxiv.org/abs/2307.09254" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">arXiv&lt;/a>
@@ -129,8 +129,8 @@ Shuo Li, &lt;span style="text-decoration:underline;">Sangdon Park&lt;/span>, Ins
 &lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">NAACL&lt;/span>
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#fee2e2; color:#b91c1c;">🏆 ICML&amp;#39;23 TEACH Workshop Best Paper Award&lt;/span>
-&lt;span style="font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">ICML&amp;#39;23 TEACH Workshop&lt;/span>&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:8px; row-gap:3px; font-size:11px; font-weight:400; padding:2px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
-&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/upenn.svg" alt="UPenn" title="UPenn" style="display:block; box-sizing:content-box; height:19px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
+&lt;span style="font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">ICML&amp;#39;23 TEACH Workshop&lt;/span>&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:7px; row-gap:2px; font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/upenn.svg" alt="UPenn" title="UPenn" style="display:block; box-sizing:content-box; height:12px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://arxiv.org/abs/2307.04642" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">arXiv&lt;/a>
@@ -148,8 +148,8 @@ Wenwen Si, &lt;span style="text-decoration:underline;">Sangdon Park&lt;/span>, I
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">ICLR&lt;/span>
-&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:8px; row-gap:3px; font-size:11px; font-weight:400; padding:2px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
-&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/upenn.svg" alt="UPenn" title="UPenn" style="display:block; box-sizing:content-box; height:19px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:7px; row-gap:2px; font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/upenn.svg" alt="UPenn" title="UPenn" style="display:block; box-sizing:content-box; height:12px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://arxiv.org/abs/2310.12964" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">arXiv&lt;/a>
@@ -167,6 +167,8 @@ Wenwen Si, &lt;span style="text-decoration:underline;">Sangdon Park&lt;/span>, I
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">Security&lt;/span>
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:7px; row-gap:2px; font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/upenn.svg" alt="UPenn" title="UPenn" style="display:block; box-sizing:content-box; height:12px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://arxiv.org/abs/2211.09330" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">arXiv&lt;/a>
@@ -185,6 +187,8 @@ Ramneet Kaur, Kaustubh Sridhar, &lt;span style="text-decoration:underline;">Sang
 &lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#e5e7eb; color:#1f2937;">ICCPS&lt;/span>
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#fee2e2; color:#b91c1c;">🏆 ICCPS&amp;#39;23 Best Paper Award Finalist&lt;/span>
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:7px; row-gap:2px; font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/upenn.svg" alt="UPenn" title="UPenn" style="display:block; box-sizing:content-box; height:12px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://dl.acm.org/doi/10.1145/3576841.3585931" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">ACM&lt;/a>
@@ -202,6 +206,8 @@ Ramneet Kaur, Kaustubh Sridhar, &lt;span style="text-decoration:underline;">Sang
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">NeurIPS&lt;/span>
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:7px; row-gap:2px; font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/upenn.svg" alt="UPenn" title="UPenn" style="display:block; box-sizing:content-box; height:12px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://arxiv.org/abs/2207.02440" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">arXiv&lt;/a>
@@ -251,6 +257,10 @@ Shuo Li, &lt;span style="text-decoration:underline;">Sangdon Park&lt;/span>, Xia
 &lt;/div>
 &lt;div class="pub-card-venue" style="font-size:12px;">
 2022
+&lt;/div>
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:7px; row-gap:2px; font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/upenn.svg" alt="UPenn" title="UPenn" style="display:block; box-sizing:content-box; height:12px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://arxiv.org/abs/2204.07482" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">arXiv&lt;/a>
@@ -365,8 +375,8 @@ Minjae Lee, Kyunghyun Cho, &lt;span style="text-decoration:underline;">Sangdon P
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">ICLR&lt;/span>
-&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:8px; row-gap:3px; font-size:11px; font-weight:400; padding:2px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
-&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/nyu-wordmark.svg" alt="NYU" title="NYU" style="display:block; box-sizing:content-box; height:9px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:7px; row-gap:2px; font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/nyu-wordmark.svg" alt="NYU" title="NYU" style="display:block; box-sizing:content-box; height:9px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://arxiv.org/abs/2610.04845" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">arXiv&lt;/a>
@@ -402,8 +412,8 @@ Minjae Gwon*, Minseok Kim*, Taesoo Kim, &lt;span style="text-decoration:underlin
 2026
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
-&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:8px; row-gap:3px; font-size:11px; font-weight:400; padding:2px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
-&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/georgia-tech.svg" alt="Georgia Tech" title="Georgia Tech" style="display:block; box-sizing:content-box; height:17px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;img src="https://sangdon.github.io/media/logos/microsoft.svg" alt="Microsoft" title="Microsoft" style="display:block; box-sizing:content-box; height:11px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:7px; row-gap:2px; font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/georgia-tech.svg" alt="Georgia Tech" title="Georgia Tech" style="display:block; box-sizing:content-box; height:13px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;img src="https://sangdon.github.io/media/logos/microsoft.svg" alt="Microsoft" title="Microsoft" style="display:block; box-sizing:content-box; height:12px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://arxiv.org/abs/2612.08921" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">arXiv&lt;/a>
@@ -435,8 +445,8 @@ Xiang Cheng, Fan Sang, Yibin Yang, Hang Zhang, &lt;span style="text-decoration:u
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">CCS&lt;/span>
-&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:8px; row-gap:3px; font-size:11px; font-weight:400; padding:2px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
-&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/georgia-tech.svg" alt="Georgia Tech" title="Georgia Tech" style="display:block; box-sizing:content-box; height:17px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;img src="https://sangdon.github.io/media/logos/microsoft.svg" alt="Microsoft" title="Microsoft" style="display:block; box-sizing:content-box; height:11px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;img src="https://sangdon.github.io/media/logos/toronto.svg" alt="University of Toronto" title="University of Toronto" style="display:block; box-sizing:content-box; height:18px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:7px; row-gap:2px; font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/georgia-tech.svg" alt="Georgia Tech" title="Georgia Tech" style="display:block; box-sizing:content-box; height:13px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;img src="https://sangdon.github.io/media/logos/microsoft.svg" alt="Microsoft" title="Microsoft" style="display:block; box-sizing:content-box; height:12px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;img src="https://sangdon.github.io/media/logos/toronto.svg" alt="University of Toronto" title="University of Toronto" style="display:block; box-sizing:content-box; height:9px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;/div>
 &lt;div class="pub-card" style="padding:0.9rem 1.1rem; border-radius:12px; margin-bottom:0.6rem;">
@@ -504,8 +514,8 @@ Xiang Cheng*, &lt;span style="text-decoration:underline;">Sangdon Park*&lt;/span
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#e5e7eb; color:#1f2937;">DSN&lt;/span>
-&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:8px; row-gap:3px; font-size:11px; font-weight:400; padding:2px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
-&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/georgia-tech.svg" alt="Georgia Tech" title="Georgia Tech" style="display:block; box-sizing:content-box; height:17px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;img src="https://sangdon.github.io/media/logos/microsoft.svg" alt="Microsoft" title="Microsoft" style="display:block; box-sizing:content-box; height:11px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:7px; row-gap:2px; font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/microsoft.svg" alt="Microsoft" title="Microsoft" style="display:block; box-sizing:content-box; height:12px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://arxiv.org/abs/2211.00111" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">arXiv&lt;/a>
@@ -575,8 +585,8 @@ Taesoo Kim, HyungSeok Han, Soyeon Park, Dae R. Jeong, Dohyeok Kim, Dongkwan Kim,
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#fee2e2; color:#b91c1c;">🏆 DARPA AIxCC Winner - $(4&amp;#43;2)M Award&lt;/span>
-&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:8px; row-gap:3px; font-size:11px; font-weight:400; padding:2px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
-&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/georgia-tech.svg" alt="Georgia Tech" title="Georgia Tech" style="display:block; box-sizing:content-box; height:17px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;img src="https://sangdon.github.io/media/logos/samsung-research.png" alt="Samsung Research" title="Samsung Research" style="display:block; box-sizing:content-box; height:11px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:7px; row-gap:2px; font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/georgia-tech.svg" alt="Georgia Tech" title="Georgia Tech" style="display:block; box-sizing:content-box; height:13px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;img src="https://sangdon.github.io/media/logos/samsung-research.png" alt="Samsung Research" title="Samsung Research" style="display:block; box-sizing:content-box; height:11px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://arxiv.org/abs/2509.14589" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">arXiv&lt;/a>
@@ -651,8 +661,8 @@ Haoran Wang, Zheng Yang, &lt;span style="text-decoration:underline;">Sangdon Par
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#e5e7eb; color:#1f2937;">DSN&lt;/span>
-&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:8px; row-gap:3px; font-size:11px; font-weight:400; padding:2px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
-&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/georgia-tech.svg" alt="Georgia Tech" title="Georgia Tech" style="display:block; box-sizing:content-box; height:17px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;img src="https://sangdon.github.io/media/logos/tii.svg" alt="TII" title="TII" style="display:block; box-sizing:content-box; height:22px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:7px; row-gap:2px; font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/georgia-tech.svg" alt="Georgia Tech" title="Georgia Tech" style="display:block; box-sizing:content-box; height:13px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;img src="https://sangdon.github.io/media/logos/tii.svg" alt="TII" title="TII" style="display:block; box-sizing:content-box; height:16px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://ieeexplore.ieee.org/document/11068853" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">IEEE&lt;/a>
@@ -687,6 +697,8 @@ Wenwen Si, Shuo Li, &lt;span style="text-decoration:underline;">Sangdon Park&lt;
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">CVPR&lt;/span>
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:7px; row-gap:2px; font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/upenn.svg" alt="UPenn" title="UPenn" style="display:block; box-sizing:content-box; height:12px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://ieeexplore.ieee.org/document/10203919" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">IEEE&lt;/a>
@@ -705,6 +717,8 @@ Ramneet Kaur, Kaustubh Sridhar, &lt;span style="text-decoration:underline;">Sang
 &lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#e5e7eb; color:#1f2937;">ICCPS&lt;/span>
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#fee2e2; color:#b91c1c;">🏆 ICCPS&amp;#39;23 Best Paper Award Finalist&lt;/span>
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:7px; row-gap:2px; font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/upenn.svg" alt="UPenn" title="UPenn" style="display:block; box-sizing:content-box; height:12px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://dl.acm.org/doi/10.1145/3576841.3585931" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">ACM&lt;/a>
@@ -737,6 +751,10 @@ Shuo Li, &lt;span style="text-decoration:underline;">Sangdon Park&lt;/span>, Xia
 &lt;/div>
 &lt;div class="pub-card-venue" style="font-size:12px;">
 2022
+&lt;/div>
+&lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:7px; row-gap:2px; font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/upenn.svg" alt="UPenn" title="UPenn" style="display:block; box-sizing:content-box; height:12px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://arxiv.org/abs/2204.07482" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">arXiv&lt;/a>
@@ -771,6 +789,8 @@ Jean Oh, Thomas M Howard, Matthew R Walter, Daniel Barber, Menglong Zhu, &lt;spa
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#e5e7eb; color:#1f2937;">ISER&lt;/span>
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:7px; row-gap:2px; font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/cmu.svg" alt="Carnegie Mellon University" title="Carnegie Mellon University" style="display:block; box-sizing:content-box; height:10px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;img src="https://sangdon.github.io/media/logos/mit.svg" alt="MIT" title="MIT" style="display:block; box-sizing:content-box; height:11px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://link.springer.com/chapter/10.1007/978-3-319-50115-4_28" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">Springer&lt;/a>
@@ -816,8 +836,8 @@ Junyoung Park, Namgyu Park, Sechan Lee, Yoon-Chan Jhi, Jihoon Cho, &lt;span styl
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:5px;">
 &lt;span style="font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; background:#dbeafe; color:#1d4ed8;">NeurIPS&lt;/span>
-&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:8px; row-gap:3px; font-size:11px; font-weight:400; padding:2px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
-&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/samsung-sds.svg" alt="Samsung SDS" title="Samsung SDS" style="display:block; box-sizing:content-box; height:9px; width:auto; margin:0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
+&lt;span style="display:inline-flex; flex-wrap:wrap; align-items:center; column-gap:7px; row-gap:2px; font-size:11px; font-weight:400; padding:1px 8px; border-radius:6px; border:1px solid #d1d5db; color:#6b7280;">
+&lt;span>Joint work with&lt;/span>&lt;img src="https://sangdon.github.io/media/logos/samsung-sds.svg" alt="Samsung SDS" title="Samsung SDS" style="display:block; box-sizing:content-box; height:9px; width:auto; margin:-1px 0; padding:1px 2px; background:#fff; border-radius:2px;">&lt;/span>
 &lt;/div>
 &lt;div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:7px;">
 &lt;a href="https://arxiv.org/abs/2607.11070" target="_blank" rel="noopener" class="pub-card-link" style="font-size:11px; padding:2px 10px; border-radius:6px; text-decoration:none;">arXiv&lt;/a>
