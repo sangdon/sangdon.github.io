@@ -94,8 +94,13 @@
     "first_name": "Minjae",
     "last_name": "Gwon",
     "name_pronunciation": "권민재",
-    "role": "POSTECH CSE MS",
+    "role": "Theori",
+    "graduated": "2026.12",
     "organizations": [
+      {
+        "name": "POSTECH CSE MS",
+        "url": ""
+      },
       {
         "name": "POSTECH CSE BS",
         "url": "cse.postech.ac.kr"
@@ -108,7 +113,7 @@
       }
     ],
     "user_groups": [
-      "MS"
+      "Alumni"
     ],
     "research_areas": ["agentic-ai-alignment"]
   },
@@ -118,6 +123,7 @@
     "last_name": "Park",
     "name_pronunciation": "박남규",
     "role": "Samsung SDS",
+    "graduated": "2025.02",
     "organizations": [
       {
         "name": "POSTECH CSE PhD+MS",

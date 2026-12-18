@@ -1,6 +1,7 @@
 # Logos for the "Joint work with" badge on publication cards.
 # Keys match the names in the bib `collab` field (separate several names with ";").
 # A name without an entry here is shown as text. Height is in pixels.
+# Alumni cards on the team page use the same files when `role` matches a name.
 # nyu.edu site header
 NYU:
   file: /media/logos/nyu-wordmark.svg
@@ -41,3 +42,7 @@ Samsung Research:
 TII:
   file: /media/logos/tii.svg
   height: 16
+# theori.io site header
+Theori:
+  file: /media/logos/theori.svg
+  height: 13

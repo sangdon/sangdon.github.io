@@ -67,6 +67,9 @@ def generate(member):
     for k, v in member.get("extra_frontmatter", {}).items():
         extra += f'\n{k}: "{v}"'
 
+    if member.get("graduated"):
+        extra += f'\ngraduated: "{member["graduated"]}"'
+
     research_areas = member.get("research_areas", [])
     if research_areas:
         areas_yaml = "\n".join(f"  - {a}" for a in research_areas)

@@ -42,6 +42,8 @@
       {{ $members := where site.Pages "Section" "authors" }}
       {{ $groupMembers := where $members ".Params.user_groups" "intersect" (slice $group) }}
       {{ $groupMembers := sort $groupMembers "Params.id" "asc" }}
+      {{- /* Alumni are listed in the order they graduated (`graduated`, "YYYY.MM"). */ -}}
+      {{ if eq $group "Alumni" }}{{ $groupMembers = sort $groupMembers "Params.graduated" "asc" }}{{ end }}
 
       <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
         {{ range $person := $groupMembers }}
@@ -81,9 +83,21 @@
             </h3>
 
             {{ if and $show_role $person.Params.role }}
+              {{- /* Alumni: `role` is the current affiliation; show its logo if data/collab_logos.yaml has one. */ -}}
+              {{ $logo := false }}
+              {{ if eq $group "Alumni" }}
+                {{ with index site.Data.collab_logos $person.Params.role }}
+                  {{ if fileExists (printf "static%s" .file) }}{{ $logo = . }}{{ end }}
+                {{ end }}
+              {{ end }}
               <p class="mt-1 text-sm text-slate-500 dark:text-slate-300">
-                {{ $person.Params.role }}<br/>
-                {{ with index $person.Params.organizations 0 }}{{ .name }}{{ end }}
+                {{ with $logo }}
+                  <img src="{{ .file | relURL }}" alt="{{ $person.Params.role }}" title="{{ $person.Params.role }}" style="display:block; box-sizing:content-box; height:11px; width:auto; margin:3px auto; padding:2px 4px; background:#fff; border-radius:3px;">
+                {{ else }}
+                  {{ $person.Params.role }}<br/>
+                {{ end }}
+                {{- /* An alumnus who finished the combined PhD+MS program graduated with a PhD. */ -}}
+                {{ with index $person.Params.organizations 0 }}{{ if eq $group "Alumni" }}{{ replace .name "PhD+MS" "PhD" }}{{ else }}{{ .name }}{{ end }}{{ end }}{{ if eq $group "Alumni" }}{{ with $person.Params.graduated }} '{{ substr . 2 2 }}{{ end }}{{ end }}
               </p>
             {{ end }}
 
